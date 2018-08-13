@@ -1,5 +1,6 @@
-一般安裝
- 儲存在 json.package中的dependencies
+## 一般安裝
+
+儲存在 json.package中的dependencies
 
 `yarn add [package]`/`npm install --save [package]`
 
