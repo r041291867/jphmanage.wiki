@@ -3,6 +3,10 @@
 
 https://vuetifyjs.com/en/
 
+## vue-router
+
+https://router.vuejs.org/zh/
+
 ## Echarts
 
 http://echarts.baidu.com/index.html
