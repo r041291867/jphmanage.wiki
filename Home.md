@@ -1,5 +1,5 @@
 # 整體檔案結構
-![jphmanage](https://imgur.com/a/SdGr4ZS)
+<img width="235" alt="2018-08-14 11 07 25" src="https://user-images.githubusercontent.com/15307170/44070482-a2bbd784-9fb6-11e8-97e6-155c38fb8707.png">
 
 `/dist`:部署網站所需檔案
 
