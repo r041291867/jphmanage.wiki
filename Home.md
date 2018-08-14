@@ -1,3 +1,14 @@
+# 整體檔案結構
+![jphmanage](https://imgur.com/a/SdGr4ZS)
+
+`/dist`:部署網站所需檔案
+
+`/src`: 網頁主要內容
+
+ ⌙`/assets/data`: 圖表程式碼，依照頁面所配置圖表分資料夾
+
+ ⌙`/assets/components`: 由vue-router指向的頁面
+
 # 相關官方文檔嚮導
 ## Vuetify
 
