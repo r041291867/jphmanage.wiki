@@ -5,7 +5,7 @@
 
 `/src`: 網頁主要內容
 
- ⌙`/assets/data`: 圖表程式碼，依照頁面所配置圖表分資料夾
+ ⌙`/assets/data`: 圖表程式碼，依照頁面所配置圖表分類
 
  ⌙`/assets/components`: 由vue-router指向的頁面
 
