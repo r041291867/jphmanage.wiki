@@ -1,13 +1,15 @@
 # 整體檔案結構
-<img width="235" alt="2018-08-14 11 07 25" src="https://user-images.githubusercontent.com/15307170/44070482-a2bbd784-9fb6-11e8-97e6-155c38fb8707.png">
+<img width="250" alt="2018-08-16 5 24 30" src="https://user-images.githubusercontent.com/15307170/44200560-79b7bf00-a179-11e8-9fb3-689f6f4defb2.png">
 
 `/dist`:部署網站所需檔案
 
 `/src`: 網頁主要內容
 
- ⌙`/assets/data`: 圖表程式碼，依照頁面所配置圖表分類
+ ⌙`/assets`: 靜態資源(logo圖片、預設資料等)
 
- ⌙`/assets/components`: 由vue-router指向的頁面
+ ⌙`/components`: 由vue-router指向的頁面
+
+   ⌙`/components/data`: 圖表程式碼
 
 # 相關官方文檔嚮導
 ## Vuetify
