@@ -12,15 +12,15 @@
    ⌙`/components/data`: 圖表程式碼
 
 # 相關官方文檔嚮導
-## Vuetify
+## Vuetify （UI框架）
 
 https://vuetifyjs.com/en/
 
-## vue-router
+## vue-router （路由分配）
 
 https://router.vuejs.org/zh/
 
-## Echarts
+## Echarts （視覺化工具）
 
 http://echarts.baidu.com/index.html
 
